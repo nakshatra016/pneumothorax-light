@@ -1,0 +1,7 @@
+data/raw/
+data/processed/
+outputs/runs/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
