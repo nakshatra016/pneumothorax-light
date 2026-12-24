@@ -1,0 +1,10 @@
+seed: 42
+image_size: 512
+batch_size: 8
+grad_accum_steps: 2
+epochs: 20
+lr: 0.0003
+encoder: mobilenet_v2
+decoder: Unet
+loss_type: tversky_focal
+pos_oversample_factor: 1.5
