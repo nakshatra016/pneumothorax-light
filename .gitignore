@@ -5,3 +5,4 @@ outputs/runs/
 __pycache__/
 *.py[cod]
 .DS_Store
+pneumothorax_bundle.zip
